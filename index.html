@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Taylor's Portfolio | Video Editor &amp; Motion Graphics Designer</title>
+  <meta
+    name="description"
+    content="Portfolio of Daniel Taylor — Personalized & Interactive Video Editor and Motion Graphics Designer with 15+ years of experience."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Oswald:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient grain & floating light layers -->
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Floating Top Pill Navigation (mirrors Panels 2-4 of inspiration) -->
+  <header class="site-header" id="siteHeader">
+    <a href="#cover" class="brand-mark" aria-label="Daniel Taylor Home">
+      <svg class="monogram-svg" viewBox="0 0 64 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path
+          d="M8 10H24C33 10 38 15.5 38 25.5C38 35.5 33 41 24 41H8V10Z"
+          stroke="currentColor"
+          stroke-width="4.5"
+          stroke-linejoin="round"
+        />
+        <path d="M15 17V34H23.5C28.5 34 31 30.5 31 25.5C31 20.5 28.5 17 23.5 17H15Z" fill="currentColor" fill-opacity="0.16" />
+        <path d="M34 11H58M46 11V42" stroke="currentColor" stroke-width="4.5" stroke-linecap="square" />
+        <path d="M3 45L61 7" stroke="#16d9c7" stroke-width="2" stroke-opacity="0.8" />
+      </svg>
+      <span class="brand-text">DT<span class="brand-year">'26</span></span>
+    </a>
+
+    <nav class="pill-nav" aria-label="Primary Navigation">
+      <a href="#profile" class="pill-link active" data-section="profile">PROFILE</a>
+      <a href="#projects" class="pill-link" data-section="projects">PROJECT</a>
+      <a href="#contact" class="pill-link" data-section="contact">CONTACT PERSON</a>
+    </nav>
+
+    <button type="button" class="resume-quick-btn" id="openResumeBtn">
+      <span class="dot-live" aria-hidden="true"></span>
+      FULL RESUME
+    </button>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         PANEL 1: COVER / TITLE SCREEN
+         ========================================================= -->
+    <section class="panel panel-cover" id="cover" aria-labelledby="cover-title">
+      <div class="panel-glow glow-teal-tr" aria-hidden="true"></div>
+      <div class="panel-glow glow-teal-bl" aria-hidden="true"></div>
+
+      <div class="cover-topbar">
+        <div class="cover-monogram" aria-hidden="true">
+          <svg class="monogram-svg monogram-lg" viewBox="0 0 64 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 10H24C33 10 38 15.5 38 25.5C38 35.5 33 41 24 41H8V10Z" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" />
+            <path d="M34 11H58M46 11V42" stroke="currentColor" stroke-width="4.5" stroke-linecap="square" />
+            <path d="M3 45L61 7" stroke="#16d9c7" stroke-width="2" stroke-opacity="0.85" />
+          </svg>
+        </div>
+        <div class="cover-meta">
+          <span>OCOEE, FL</span>
+          <span class="sep">/</span>
+          <span>15+ YEARS EXPERIENCE</span>
+        </div>
+      </div>
+
+      <div class="cover-stage">
+        <!-- Left crimson pill-cutout frame from Panel 1 -->
+        <div class="crimson-badge-wrap">
+          <div class="crimson-arch">
+            <div class="portrait-slot" data-portrait-slot="cover">
+              <img src="assets/portrait.jpg" alt="Daniel Taylor headshot" class="portrait-img portrait-img-cover" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Center giant title lockup -->
+        <div class="cover-title-block">
+          <h1 id="cover-title" class="mega-title">
+            <span class="mega-title-owner">DANIEL TAYLOR&rsquo;S</span>
+            <span class="mega-title-main">PORTFOLIO</span>
+          </h1>
+          <p class="role-kicker">
+            <span class="square-bullet" aria-hidden="true"></span>
+            VIDEO EDITOR &amp; MOTION GRAPHICS DESIGNER
+          </p>
+          <p class="cover-subname">PRESALES ENGINEERING &bull; PERSONALIZED &amp; INTERACTIVE MULTIMEDIA</p>
+        </div>
+      </div>
+
+      <!-- Vertical game-menu style launcher (START / OPTIONS / REELS) -->
+      <nav class="cover-menu" aria-label="Quick Start Menu">
+        <a href="#profile" class="menu-item menu-item-primary">START</a>
+        <a href="#projects" class="menu-item">REELS &amp; WORK</a>
+        <a href="#contact" class="menu-item">CONTACT</a>
+      </nav>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PANEL 2: PROFILE, ABOUT ME, SOFTWARE SKILLS & CREDENTIALS
+         ========================================================= -->
+    <section class="panel panel-profile" id="profile" aria-labelledby="profile-heading">
+      <div class="panel-glow glow-teal-tl" aria-hidden="true"></div>
+      <div class="panel-glow glow-crimson-bl" aria-hidden="true"></div>
+      <canvas class="ember-canvas" id="emberCanvas" aria-hidden="true"></canvas>
+
+      <div class="container profile-grid">
+        <!-- Left Column: Identity + Editorial Portrait + Core Competencies -->
+        <div class="profile-left">
+          <div class="identity-header">
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>HELLO, I AM</p>
+            <h2 id="profile-heading" class="person-name">DANIEL TAYLOR</h2>
+            <p class="person-location">Ocoee, FL &bull; Presales Engineer, Motion Designer &amp; Video Editor &bull; 15+ Years</p>
+          </div>
+
+          <figure class="profile-portrait-stage">
+            <div class="portrait-ambient-aura" aria-hidden="true"></div>
+            <div class="portrait-frame-editorial" data-portrait-slot="profile">
+              <img src="assets/portrait.jpg" alt="Daniel Taylor" class="portrait-img portrait-img-profile" />
+              <div class="portrait-scrim" aria-hidden="true"></div>
+              <figcaption class="portrait-caption-bar">
+                <span class="caption-role"><i aria-hidden="true"></i>VIDEO EDITOR &amp; MOTION DESIGNER</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <!-- Core Competencies & Workflow (Editorial 3-Pillar + Spec Grid) -->
+          <div class="competencies-editorial">
+            <div class="editorial-heading-row">
+              <h3 class="mini-heading">CORE COMPETENCIES</h3>
+              <span class="heading-rule" aria-hidden="true"></span>
+            </div>
+
+            <div class="competency-pillars">
+              <div class="pillar-row">
+                <span class="pillar-num">01</span>
+                <div class="pillar-content">
+                  <h4>POST &amp; MOTION</h4>
+                  <p>Video Editing &amp; Post-Production &bull; Motion Graphics &amp; Animation &bull; Visual Storytelling &amp; Pacing</p>
+                </div>
+              </div>
+              <div class="pillar-row">
+                <span class="pillar-num">02</span>
+                <div class="pillar-content">
+                  <h4>CRAFT &amp; FINISH</h4>
+                  <p>Color Correction &amp; Audio Balancing &bull; Educational &amp; Technical Content &bull; Brand &amp; Style Guideline Compliance</p>
+                </div>
+              </div>
+              <div class="pillar-row">
+                <span class="pillar-num">03</span>
+                <div class="pillar-content">
+                  <h4>PRODUCTION OPS</h4>
+                  <p>Workflow &amp; Asset Management &bull; Multi-Project Prioritization &bull; Cross-Functional Collaboration</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="workflow-specs">
+              <div class="spec-item">
+                <span class="spec-label">PLATFORMS</span>
+                <span class="spec-val">Windows &amp; macOS</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">COLLABORATION</span>
+                <span class="spec-val">MS Office, Teams, Zoom, WebEx</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education moved below Core Competencies -->
+          <div class="education-editorial">
+            <div class="editorial-heading-row">
+              <h3 class="mini-heading">EDUCATION</h3>
+              <span class="heading-rule" aria-hidden="true"></span>
+            </div>
+            <div class="edu-card" id="educationCard">
+              <span class="date-pill">2007 – 2010</span>
+              <h4>Ringling College of Art &amp; Design</h4>
+              <p class="edu-place">Sarasota, FL</p>
+              <p class="edu-degree">Computer Animation</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: About Me + Software Skills + Full-Width Experience -->
+        <div class="profile-right">
+          <div class="about-block">
+            <h3 class="section-display-heading">ABOUT ME</h3>
+            <p class="about-copy">
+              Personalized &amp; Interactive video editor and motion graphics designer with <strong>15+ years of experience</strong>
+              creating engaging multimedia for technical, educational, B2B and client-facing audiences. Expert in video editing,
+              motion graphics, animation, and workflow management. Adept at transforming complex concepts into clear, compelling
+              learning experiences while meeting tight deadlines and brand standards.
+            </p>
+          </div>
+
+          <div class="skills-block">
+            <h3 class="section-display-heading">SOFTWARE SKILLS</h3>
+
+            <!-- Glowing Adobe App Icons -->
+            <div class="software-grid" role="list">
+              <div class="sw-tile sw-ae" role="listitem">
+                <span class="sw-badge">Ae</span>
+                <span class="sw-name">After Effects</span>
+              </div>
+              <div class="sw-tile sw-pr" role="listitem">
+                <span class="sw-badge">Pr</span>
+                <span class="sw-name">Premiere Pro</span>
+              </div>
+              <div class="sw-tile sw-ps" role="listitem">
+                <span class="sw-badge">Ps</span>
+                <span class="sw-name">Photoshop</span>
+              </div>
+              <div class="sw-tile sw-ai" role="listitem">
+                <span class="sw-badge">Ai</span>
+                <span class="sw-name">Illustrator</span>
+              </div>
+              <div class="sw-tile sw-au" role="listitem">
+                <span class="sw-badge">Au</span>
+                <span class="sw-name">Audition</span>
+              </div>
+              <div class="sw-tile sw-id" role="listitem">
+                <span class="sw-badge">Id</span>
+                <span class="sw-name">InDesign</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-block ai-skills-block">
+            <h3 class="section-display-heading">AI SKILLS</h3>
+
+            <!-- Glowing AI Tool Icons -->
+            <div class="ai-skills-grid" role="list">
+              <div class="sw-tile sw-antigravity" role="listitem">
+                <span class="sw-badge" aria-hidden="true">
+                  <svg class="ai-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3L4 20h3.6l1.7-3.8h5.4L16.4 20H20L12 3z" />
+                    <path d="M9.6 13.2L12 7.8l2.4 5.4" />
+                  </svg>
+                </span>
+                <span class="sw-name">Antigravity</span>
+              </div>
+              <div class="sw-tile sw-claude" role="listitem">
+                <span class="sw-badge" aria-hidden="true">
+                  <svg class="ai-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M6.2 4.8l11.6 14.4M17.8 4.8L6.2 19.2" />
+                  </svg>
+                </span>
+                <span class="sw-name">Claude</span>
+              </div>
+              <div class="sw-tile sw-higgsfield" role="listitem">
+                <span class="sw-badge" aria-hidden="true">Hf</span>
+                <span class="sw-name">Higgsfield</span>
+              </div>
+              <div class="sw-tile sw-chatgpt" role="listitem">
+                <span class="sw-badge" aria-hidden="true">
+                  <svg class="ai-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3.5a4.5 4.5 0 0 1 4.2 2.9 4.5 4.5 0 0 1 2.8 6.8 4.5 4.5 0 0 1-4.8 6.4A4.5 4.5 0 0 1 7.8 18a4.5 4.5 0 0 1-2.8-6.8A4.5 4.5 0 0 1 12 3.5z" />
+                    <circle cx="12" cy="12" r="2.2" />
+                  </svg>
+                </span>
+                <span class="sw-name">ChatGPT</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience aligned directly below AI Skills -->
+          <div class="experience-block">
+            <h3 class="section-display-heading">EXPERIENCE</h3>
+            <div class="exp-tabs" role="tablist" aria-label="Career History">
+              <button type="button" class="exp-tab active" role="tab" aria-selected="true" data-role="precisely">
+                <span class="exp-years">2018 – Present</span>
+                <strong>Precisely</strong>
+                <small>Presales Engineer / Assoc. Presales Engineer</small>
+              </button>
+              <button type="button" class="exp-tab" role="tab" aria-selected="false" data-role="realtime">
+                <span class="exp-years">2011 – 2018</span>
+                <strong>Real Time Content</strong>
+                <small>Motion Graphics Designer</small>
+              </button>
+              <button type="button" class="exp-tab" role="tab" aria-selected="false" data-role="elevation">
+                <span class="exp-years">Nov 2010 – Apr 2011</span>
+                <strong>Elevation Church</strong>
+                <small>Video Producer</small>
+              </button>
+              <button type="button" class="exp-tab" role="tab" aria-selected="false" data-role="steelroots">
+                <span class="exp-years">2010 – 2011</span>
+                <strong>Steelroots.tv</strong>
+                <small>Video Production Internship</small>
+              </button>
+            </div>
+
+            <div class="exp-detail-box" id="expDetailBox" role="tabpanel">
+              <div class="exp-detail-head">
+                <h4 id="expCompany">Precisely (formerly Syncsort / Pitney Bowes)</h4>
+                <span class="exp-role-label" id="expTitle">Presales Engineer / Associate Presales Engineer &bull; Apr 2018 – Present</span>
+              </div>
+              <ul class="exp-bullets" id="expBullets">
+                <li>Edited and enhanced video demos and learning-style content using professional workflows.</li>
+                <li>Designed motion graphics, animations, and visual callouts to clarify technical concepts.</li>
+                <li>Managed multiple concurrent projects under tight deadlines.</li>
+                <li>Adapted editorial style for demos, proofs-of-concept, and tutorials.</li>
+                <li>Maintained brand consistency across multimedia assets.</li>
+                <li>Created and managed a digital asset intranet site for sales engineering.</li>
+                <li>Supported cross-functional teams with scheduling, logistics, and production coordination.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PANEL 3: WORK & REELS
+         ========================================================= -->
+    <section class="panel panel-projects" id="projects" aria-labelledby="projects-heading">
+      <div class="panel-glow glow-teal-tr" aria-hidden="true"></div>
+      <div class="panel-glow glow-teal-bl" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="projects-header">
+          <h2 id="projects-heading" class="section-display-heading section-display-lg">
+            WORK &amp; REELS
+          </h2>
+        </div>
+
+        <div class="bento-grid" id="bentoGrid">
+          <!-- 1. Demo Reel (Centered Spotlight) -->
+          <article class="bento-card bento-spotlight card-crimson" data-project-id="reel-1">
+            <div class="card-visual card-visual-video card-visual-spotlight">
+              <video
+                class="card-video-preview"
+                src="assets/videos/demo-reel-1.mp4#t=27"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+              ></video>
+              <div class="video-scrim" aria-hidden="true"></div>
+              <div class="play-badge">
+                <span class="play-circle" aria-hidden="true">&#9654;</span>
+                <span>DEMO REEL &bull; 2:54</span>
+              </div>
+            </div>
+            <div class="card-body card-body-centered">
+              <span class="card-kicker">FEATURED REEL &bull; MOTION &amp; INTERACTIVE</span>
+              <h3>Demo Reel — Motion Graphics &amp; Interactive Video</h3>
+              <p>2:54 compilation spanning kinetic typography, B2B explainers, and personalized interactive experiences for Tire Pros, RSM, AmEx, BCBS NC, MetLife &amp; Aviva.</p>
+              <button type="button" class="card-action" data-project="reel-1">WATCH DEMO REEL &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 2. ELFA Conference Horizon Shuttles 3-Video Series -->
+          <article class="bento-card bento-third card-teal" data-project-id="elfa-horizon">
+            <div class="card-visual card-visual-video">
+              <video
+                class="card-video-preview preview-crop-player"
+                src="assets/videos/elfa-video-1-origination.mp4#t=74"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+              ></video>
+              <div class="video-scrim" aria-hidden="true"></div>
+              <div class="play-badge">
+                <span class="play-circle" aria-hidden="true">&#9654;</span>
+                <span>3-PART SERIES &bull; 7:17 TOTAL</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-kicker">ELFA CONFERENCE &bull; BRANDING, ANIMATION, EDITING &amp; INTERACTIVE VIDEO BY DANIEL TAYLOR</span>
+              <h3>Horizon Shuttles — End-to-End Equipment Finance Series (3 Videos)</h3>
+              <p>Futuristic space-shuttle leasing case study created for the ELFA Conference demonstrating Origination, Digital Servicing, and End-of-Lease journeys.</p>
+              <button type="button" class="card-action" data-project="elfa-horizon">WATCH 3-PART SERIES &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 3. Aviva Pension Demo -->
+          <article class="bento-card bento-third card-teal" data-project-id="aviva-pension">
+            <div class="card-visual card-visual-video">
+              <video
+                class="card-video-preview"
+                src="assets/videos/aviva-pension-demo.mp4#t=13"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+              ></video>
+              <div class="video-scrim" aria-hidden="true"></div>
+              <div class="play-badge">
+                <span class="play-circle" aria-hidden="true">&#9654;</span>
+                <span>WATCH DEMO &bull; 3:36</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-kicker">CLIENT DEMO &bull; ALL ANIMATION &amp; STORYFLOW BY DANIEL TAYLOR</span>
+              <h3>Aviva — Personalized Interactive Pension Demo</h3>
+              <p>End-to-end 2D motion animation and interactive storyflow guiding policyholders through annual statements, fund performance, and retirement projections.</p>
+              <button type="button" class="card-action" data-project="aviva-pension">WATCH FULL DEMO &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 4. Tire Pros -->
+          <article class="bento-card bento-third card-crimson" data-project-id="tire-pros">
+            <div class="card-visual card-visual-video">
+              <video
+                class="card-video-preview"
+                src="assets/videos/tire-pros.mp4#t=8"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+              ></video>
+              <div class="video-scrim" aria-hidden="true"></div>
+              <div class="play-badge">
+                <span class="play-circle" aria-hidden="true">&#9654;</span>
+                <span>WATCH SPOT &bull; 0:36 (SILENT)</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-kicker">CLIENT DEMO &bull; ANIMATION BY DANIEL TAYLOR</span>
+              <h3>Tire Pros — Basics of Tire Care (A.I.R.)</h3>
+              <p>Kinetic typography, rolling wheel mechanics, and mechanical odometer animation guiding drivers through Align, Inflate &amp; Rotate maintenance.</p>
+              <button type="button" class="card-action" data-project="tire-pros">WATCH ANIMATION &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 5. Rock the Worship Promo -->
+          <article class="bento-card bento-third card-teal" data-project-id="rock-the-worship">
+            <div class="card-visual card-visual-video">
+              <video
+                class="card-video-preview preview-contain"
+                src="assets/videos/rock-the-worship-promo.mp4#t=34"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+              ></video>
+              <div class="video-scrim" aria-hidden="true"></div>
+              <div class="play-badge">
+                <span class="play-circle" aria-hidden="true">&#9654;</span>
+                <span>WATCH PROMO &bull; 0:40</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-kicker">EVENT PROMO &bull; AFTER EFFECTS &amp; ILLUSTRATOR BY DANIEL TAYLOR</span>
+              <h3>Rock the Worship — Youth Night Promo</h3>
+              <p>High-energy Rock Band–themed youth worship night promo featuring custom Illustrator vector assets, kinetic typography, and 3D fretboard animation.</p>
+              <button type="button" class="card-action" data-project="rock-the-worship">WATCH PROMO &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 6. Zest Insurance Plan Comparison -->
+          <article class="bento-card bento-third card-teal" data-project-id="zest-insurance">
+            <div class="card-visual card-visual-image">
+              <img src="assets/zest-insurance.jpg" alt="Zest Insurance branding" class="card-image-preview" />
+              <div class="play-badge">
+                <span class="play-circle" aria-hidden="true">&#9654;</span>
+                <span>INTERACTIVE DEMO &#8599;</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-kicker">INTERACTIVE PRODUCT DEMO &bull; BRANDING, ANIMATION &amp; STORYFLOW BY DANIEL TAYLOR</span>
+              <h3>Zest Insurance — Interactive Plan Comparison</h3>
+              <p>Health insurance vertical demo featuring custom Zest branding, motion animation, storyflow, and live interactive plan-comparison controls.</p>
+              <button type="button" class="card-action" data-project="zest-insurance">EXPLORE &amp; LAUNCH DEMO &rarr;</button>
+            </div>
+          </article>
+
+          <!-- 7. Digital Transformation Conference Booth Loop -->
+          <article class="bento-card bento-third card-teal" data-project-id="digital-transformation">
+            <div class="card-visual card-visual-video">
+              <video
+                class="card-video-preview"
+                src="assets/videos/digital-transformation-booth.mp4#t=68"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+              ></video>
+              <div class="video-scrim" aria-hidden="true"></div>
+              <div class="play-badge">
+                <span class="play-circle" aria-hidden="true">&#9654;</span>
+                <span>BOOTH LOOP &bull; 2:03 (SILENT)</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-kicker">CONFERENCE DISPLAY &bull; AFTER EFFECTS MOTION BY DANIEL TAYLOR</span>
+              <h3>Digital Transformation Conference — Booth Loop</h3>
+              <p>Silent, seamless looping motion slideshow created in After Effects for trade-show screen display, illustrating EngageOne architecture and ROI.</p>
+              <button type="button" class="card-action" data-project="digital-transformation">WATCH LOOP &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PANEL 4: CONTACT ME
+         ========================================================= -->
+    <section class="panel panel-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="panel-glow glow-teal-tr" aria-hidden="true"></div>
+      <div class="panel-glow glow-teal-bl" aria-hidden="true"></div>
+
+      <div class="container contact-shell">
+        <div class="contact-left">
+          <div class="contact-identity-row">
+            <div class="circular-avatar">
+              <div class="portrait-slot portrait-slot-circle" data-portrait-slot="contact">
+                <img src="assets/portrait.jpg" alt="Daniel Taylor" class="portrait-img portrait-img-circle" />
+              </div>
+              <p class="avatar-caption">DANIEL TAYLOR<br /><span>OCOEE, FL</span></p>
+            </div>
+
+            <div class="contact-links-block">
+              <h2 id="contact-heading" class="section-display-heading">CONTACT ME</h2>
+              <ul class="contact-list">
+                <li>
+                  <a href="tel:+19802280411" class="contact-row">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                    </span>
+                    <span class="contact-val">(980) 228-0411</span>
+                  </a>
+                </li>
+                <li>
+                  <div class="contact-row contact-row-copy">
+                    <a href="mailto:dtaylor1286@gmail.com" class="contact-link-inner">
+                      <span class="contact-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <rect x="2" y="4" width="20" height="16" rx="2" />
+                          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                      </span>
+                      <span class="contact-val">dtaylor1286@gmail.com</span>
+                    </a>
+                    <button type="button" class="copy-btn" data-copy="dtaylor1286@gmail.com" aria-label="Copy email address">COPY</button>
+                  </div>
+                </li>
+                <li>
+                  <div class="contact-row">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                        <circle cx="12" cy="10" r="3" />
+                      </svg>
+                    </span>
+                    <span class="contact-val">Ocoee, Florida</span>
+                  </div>
+                </li>
+                <li>
+                  <button type="button" class="contact-row contact-row-btn" data-project="reel-1">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="5 3 19 12 5 21 5 3" />
+                      </svg>
+                    </span>
+                    <span class="contact-val">Watch Demo Reel</span>
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Miniature Career & Education Milestone Cards -->
+          <div class="era-cards">
+            <button type="button" class="era-card" data-jump-target="educationCard">
+              <div class="era-thumb era-thumb-1">
+                <span>RINGLING COLLEGE</span>
+                <strong>COMPUTER ANIMATION</strong>
+              </div>
+              <span class="era-year">2007 – 2010</span>
+            </button>
+            <button type="button" class="era-card" data-jump-role="steelroots">
+              <div class="era-thumb era-thumb-4">
+                <span>STEELROOTS.TV</span>
+                <strong>VIDEO INTERNSHIP</strong>
+              </div>
+              <span class="era-year">2010 – 2011</span>
+            </button>
+            <button type="button" class="era-card" data-jump-role="elevation">
+              <div class="era-thumb era-thumb-5">
+                <span>ELEVATION CHURCH</span>
+                <strong>VIDEO PRODUCER</strong>
+              </div>
+              <span class="era-year">2010 – 2011</span>
+            </button>
+            <button type="button" class="era-card" data-jump-role="realtime">
+              <div class="era-thumb era-thumb-2">
+                <span>REAL TIME CONTENT</span>
+                <strong>MOTION GRAPHICS</strong>
+              </div>
+              <span class="era-year">2011 – 2018</span>
+            </button>
+            <button type="button" class="era-card" data-jump-role="precisely">
+              <div class="era-thumb era-thumb-3">
+                <span>PRECISELY</span>
+                <strong>PRESALES &amp; VIDEO</strong>
+              </div>
+              <span class="era-year">2018 – PRESENT</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <span>&copy; 2026 Daniel Taylor &bull; Ocoee, FL</span>
+          <a href="#cover">BACK TO TOP &uarr;</a>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Project / Demo Reel Inspection Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="closeProjectModal" aria-label="Close modal">&times;</button>
+      <span class="modal-kicker" id="modalKicker">PROJECT</span>
+      <h3 class="modal-title" id="modalTitle">Title</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+
+      <div class="modal-player-box" id="modalPlayerBox">
+        <!-- Populated dynamically: embeds video URL if configured, or shows link setup preview -->
+      </div>
+
+      <div class="modal-meta-grid">
+        <div>
+          <h4>KEY DELIVERABLES</h4>
+          <ul id="modalHighlights"></ul>
+        </div>
+        <div>
+          <h4>TOOLS &amp; CRAFT</h4>
+          <div class="modal-tags" id="modalTools"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Printable Resume Modal -->
+  <div class="modal-backdrop" id="resumeModal" hidden aria-hidden="true">
+    <div class="modal-dialog modal-dialog-wide" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+      <button type="button" class="modal-close" id="closeResumeModal" aria-label="Close resume modal">&times;</button>
+      <div class="resume-sheet-head">
+        <div>
+          <h3 class="modal-title" id="resumeModalTitle">DANIEL TAYLOR</h3>
+          <p class="resume-contact-line">(980) 228-0411 &bull; dtaylor1286@gmail.com &bull; Ocoee, FL</p>
+        </div>
+        <button type="button" class="btn-primary-ice" id="printResumeBtn">PRINT / SAVE PDF</button>
+      </div>
+      <div class="resume-sheet-body">
+        <section>
+          <h4>PROFESSIONAL SUMMARY</h4>
+          <p>
+            Personalized &amp; Interactive video editor and motion graphics designer with 15+ years of experience creating
+            engaging multimedia for technical, educational, B2B and client-facing audiences. Expert in video editing,
+            motion graphics, animation, and workflow management. Adept at transforming complex concepts into clear,
+            compelling learning experiences while meeting tight deadlines and brand standards.
+          </p>
+        </section>
+        <section>
+          <h4>EXPERIENCE</h4>
+          <p><strong>Precisely (formerly Syncsort / Pitney Bowes)</strong> — Presales Engineer / Associate Presales Engineer (Apr 2018 – Present)</p>
+          <p><strong>Real Time Content (acquired by Pitney Bowes)</strong> — Motion Graphics Designer (Apr 2011 – Apr 2018)</p>
+          <p><strong>Elevation Church</strong> — Video Producer (Nov 2010 – Apr 2011)</p>
+          <p><strong>Steelroots.tv</strong> — Video Production Internship (2010 – 2011)</p>
+        </section>
+        <section>
+          <h4>TECHNICAL SKILLS &amp; EDUCATION</h4>
+          <p><strong>Adobe Creative Cloud:</strong> After Effects, Premiere Pro, Photoshop, Illustrator, Audition, InDesign</p>
+          <p><strong>Post &amp; Delivery:</strong> Color correction, audio balancing, pacing, compression, codecs, multi-format delivery</p>
+          <p><strong>Collaboration &amp; AI:</strong> Microsoft Office, Teams, Zoom, WebEx, Copilot, ChatGPT, Claude, Perplexity &bull; Windows &amp; macOS</p>
+          <p><strong>Education:</strong> Ringling College of Art &amp; Design – Sarasota, FL — Computer Animation (2007 – 2010)</p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
