@@ -10,6 +10,7 @@ const REEL_URLS = {
   'tire-pros': 'assets/videos/tire-pros.mp4',
   'rock-the-worship': 'assets/videos/rock-the-worship-promo.mp4',
   'digital-transformation': 'assets/videos/digital-transformation-booth.mp4',
+  'lauren-philip-wedding': 'assets/videos/lauren-philip-wedding-recap.mp4',
   'reel-1': 'assets/videos/demo-reel-1.mp4',
 };
 
@@ -150,6 +151,18 @@ const PROJECT_DETAILS = {
       'Designed as a silent, self-looping visual attractor calibrated for conference booth displays',
     ],
     tools: ['After Effects', 'Motion Design', 'Infographics', 'Trade-Show Loop'],
+  },
+  'lauren-philip-wedding': {
+    kicker: 'WEDDING FILM \u2022 SHOT & EDITED BY DANIEL TAYLOR \u2022 CANON 7D DSLR',
+    title: 'Lauren & Philip Wedding Recap',
+    desc: 'Cinematic 2:25 wedding highlight recap shot and edited by Daniel Taylor on a Canon 7D DSLR, weaving together misty mountain bridal portraits, an intimate pre-ceremony gift exchange, outdoor garden vows, reception celebrations, and a nighttime sparkler send-off.',
+    isReel: true,
+    highlights: [
+      'Full-day DSLR cinematography shot on a Canon 7D with shallow depth-of-field framing and natural lighting',
+      'Music-driven narrative pacing from misty mountain portraits and pre-ceremony moments through vows and reception',
+      'Warm cinematic color grading, seamless editorial transitions, and nighttime sparkler send-off finale',
+    ],
+    tools: ['Canon 7D DSLR', 'Cinematography', 'Video Editing', 'Color Grading', 'Storytelling'],
   },
   'reel-1': {
     kicker: 'DEMO REEL 1 \u2022 2:54 MOTION GRAPHICS & INTERACTIVE VIDEO',
